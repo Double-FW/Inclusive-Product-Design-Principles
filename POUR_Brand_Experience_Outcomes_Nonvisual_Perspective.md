@@ -1,5 +1,7 @@
 # WCAG POUR through brand experience: a nonvisual perspective model
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-04](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-30](https://github.com/Double-FW/Design_Thinking/blob/main/examples/paired-perspective-and-design-exercises.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## A first-person nonvisual perspective for digital brands, products and services
 
 **Scope:** This is an authored analytical perspective model, not a participant quotation or population finding. It prompts questions for research and does not define or alter WCAG. WCAG’s four principles remain Perceivable, Operable, Understandable, and Robust. The emotional phrases below are optional research lenses; check [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles/blob/main/START_HERE.md) for their current status.
@@ -10,7 +12,7 @@ This does not mean that branding disappears. It means the brand reaches me throu
 
 I experience whether the organisation speaks clearly, whether its controls tell the truth, whether I can move efficiently, whether my choices are respected and whether the service remains dependable. These behaviours create tone and character as surely as colour and typography do for a sighted person.
 
-The four principles remain accessibility principles. As a research prompt, I can ask whether an experience helps me feel seen, capable, confident, or safe. Those feelings are not guaranteed by a functional result and should not be inferred without appropriate evidence. Functional outcomes and reported emotional experience are related questions, but they are distinct.
+The four principles remain accessibility principles. As a research prompt, I can ask whether an experience helps me feel seen, capable, confident, safe or valued. Those feelings are not guaranteed by a functional result and should not be inferred without appropriate evidence. Functional outcomes and reported emotional experience are related questions, but they are distinct.
 
 My central expectation is:
 
@@ -27,7 +29,7 @@ These lenses are related, but they do not have equal functional consequences.
 3. **I need context and consequence.** An action I can perform but cannot understand is not meaningful agency.
 4. **I need continuing reliability.** An experience that works once, with one tool or only on the ideal path cannot support trust.
 
-In this model, **feeling valued** is an optional lens across the four discussions. It is not a guaranteed outcome. I might explore whether the product respects my time, privacy, choices, and experience.
+In this model, **feeling valued** is my emotional lens for the proposed Double FW Satisfactory principle, alongside the four WCAG principles. It is not a guaranteed outcome. I might explore whether the product respects my time, privacy, choices, and experience.
 
 ---
 
@@ -225,9 +227,11 @@ The experience says:
 
 ---
 
-# Optional brand-experience lens: feeling valued
+<a id="optional-brand-experience-lens-feeling-valued"></a>
 
-Feeling valued is not a fifth WCAG principle or a guaranteed result of the four principles. Here it is a proposed lens for examining whether a product appears to consider a person's time, privacy, choices, and experience.
+# 5. Satisfactory: I feel valued
+
+Feeling valued is not a fifth WCAG principle or a guaranteed result of the four principles. Here it is the emotional lens of Double FW’s proposed Satisfactory principle, for examining whether a product appears to consider a person's time, privacy, choices, and experience.
 
 I feel valued when the organisation has designed the nonvisual brand experience rather than merely allowing my technology to extract some text.
 

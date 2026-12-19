@@ -1,6 +1,10 @@
 # Don’t Make Me Construct the Interface
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-03](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/needs-preferences-and-context.md), [DT-05](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/barriers-opportunities-and-comparable-experience.md), [DT-08](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md), [DT-11](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## User expectations, needs, preferences and outcomes from a congenitally blind perspective
+
+**Scope:** This authored analytical perspective is not a participant quotation, a population finding or a universal account of congenital blindness. Its questions inform design and research; actual people and their choices require their own evidence.
 
 I have never seen a web page. I do not encounter a service as a picture, a collection of boxes or a surface arranged from left to right and top to bottom. I encounter it through speech, Braille, touch, keyboard commands and a sequence of objects that have names, purposes, states and relationships.
 

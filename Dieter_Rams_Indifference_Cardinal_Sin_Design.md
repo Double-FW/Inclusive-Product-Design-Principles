@@ -1,5 +1,7 @@
 # Indifference: the cardinal sin in design
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-02](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/indifference-and-design-responsibility.md), [DT-15](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/ethical-interaction/choice-integrity-and-agency.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Exploring Dieter Rams’s warning through his ten principles
 
 > “Indifference towards people and the reality in which they live is actually the one and only cardinal sin in design.”
@@ -201,6 +203,6 @@ Indifference is therefore a design risk that can be challenged at every stage. A
 ## Related reading
 
 - [Ten principles for good digital product design: Reframing Dieter Rams for multimodal human experience](Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md)
-- [POUR reframed as brand experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
+- [POUR reframed as brand experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md)
 - [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/main/Accessible_Typography_for_UX_and_Brand_Systems.md)
 - Sophie Lovell, [Dieter Rams: As Little Design as Possible, 10th edition](https://www.sophielovell.com/2024/11/dieter-rams-as-little-design-as-possible-10th-edition/) — source page reproducing the quotation and attributing it to Rams.
