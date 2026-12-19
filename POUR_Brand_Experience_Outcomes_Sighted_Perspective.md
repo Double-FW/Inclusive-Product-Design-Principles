@@ -1,5 +1,7 @@
 # WCAG POUR through brand experience: a sighted perspective model
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-04](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md), [DT-30](https://github.com/Double-FW/Design_Thinking/blob/main/examples/paired-perspective-and-design-exercises.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## A first-person sighted perspective for digital brands, products and services
 
 **Scope:** This is an authored analytical perspective model, not a participant quotation or population finding. It prompts questions for research and does not define or alter WCAG. WCAG’s four principles remain Perceivable, Operable, Understandable, and Robust. The emotional phrases below are optional research lenses; check [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles/blob/main/START_HERE.md) for their current status.
@@ -10,7 +12,7 @@ Because I am sighted, visual design has a strong influence on my first impressio
 
 But a brand is not what the interface looks like. It is what the organisation repeatedly enables me to perceive, do, understand and trust.
 
-The four principles remain accessibility principles. As a research prompt, I can ask whether an experience helps me feel seen, capable, confident, or safe. Those feelings are not guaranteed by a functional result and should not be inferred without appropriate evidence. Functional outcomes and reported emotional experience are related questions, but they are distinct.
+The four principles remain accessibility principles. As a research prompt, I can ask whether an experience helps me feel seen, capable, confident, safe or valued. Those feelings are not guaranteed by a functional result and should not be inferred without appropriate evidence. Functional outcomes and reported emotional experience are related questions, but they are distinct.
 
 My central expectation is:
 
@@ -25,7 +27,7 @@ These lenses may be related, but they are not interchangeable.
 3. **I must understand the action and its consequences.** Agency without confidence can become risk.
 4. **I must be able to rely on the experience.** A journey that works only under ideal conditions does not create lasting trust.
 
-In this model, **feeling valued** is an optional lens across the four discussions. It is not a guaranteed result. I might explore whether the system respects my time, attention, decisions, and circumstances.
+In this model, **feeling valued** is my emotional lens for the proposed Double FW Satisfactory principle, alongside the four WCAG principles. It is not a guaranteed result. I might explore whether the system respects my time, attention, decisions, and circumstances.
 
 ---
 
@@ -221,7 +223,9 @@ Feeling safe turns successful use into trust. One successful transaction proves 
 
 ---
 
-# Optional brand-experience lens: feeling valued
+<a id="optional-brand-experience-lens-feeling-valued"></a>
+
+# 5. Satisfactory: I feel valued
 
 Feeling valued is not a decorative emotional layer and it is not achieved by adding an inclusive photograph to a campaign.
 
@@ -243,7 +247,7 @@ Emotionally, it means:
 - my refusal is respected as much as my consent; and
 - the brand’s interest in me is not limited to conversion.
 
-Feeling valued is a proposed research lens, not a test that proves the four principles have been met.
+Feeling valued is the emotional lens of Double FW’s proposed Satisfactory principle, not a fifth WCAG principle or a test that proves the four WCAG principles have been met.
 
 ---
 

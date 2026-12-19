@@ -1,5 +1,7 @@
 # From principles to people: a practical guide to visual-first and nonvisual-first UX
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-06](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md), [DT-07](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/design-practice/from-intent-to-design.md), [DT-08](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md), [DT-09](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/comparative-evaluation/comparing-design-approaches.md), [DT-11](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-27](https://github.com/Double-FW/Design_Thinking/blob/main/playbooks/design-execution/design-brief-and-review.md), [DT-29](https://github.com/Double-FW/Design_Thinking/blob/main/templates/design-and-evidence-records.md), [DT-30](https://github.com/Double-FW/Design_Thinking/blob/main/examples/paired-perspective-and-design-exercises.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Purpose
 
 UX teams inherit many useful ideas: learn from people, make tasks understandable, reduce needless effort, design for recovery, and take emotion seriously. This guide brings those ideas together with two first-person perspectives supplied for this work: *UX Principles and Methods* from a sighted perspective, and *Don’t Make Me Construct the Interface* from a congenitally blind perspective.
@@ -510,7 +512,7 @@ The guide is informed by the supplied *UX Principles and Methods* (sighted persp
 
 - *Ten principles for good digital product design: Reframing Dieter Rams for multimodal human experience*
 - *Indifference: the cardinal sin in design*
-- [POUR reframed as brand experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md)
+- [POUR reframed as brand experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md)
 - [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/main/Accessible_Typography_for_UX_and_Brand_Systems.md)
 
 ## Sources for UX concepts

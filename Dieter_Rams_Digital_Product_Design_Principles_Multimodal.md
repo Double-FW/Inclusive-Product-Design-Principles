@@ -1,5 +1,7 @@
 # Ten principles for good digital product design
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-01](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/rams-multimodal-principles.md), [DT-04](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md), [DT-10](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/brand-and-communication/brand-promise-expression-and-experience.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Reframing Dieter Rams for multimodal human experience
 
 Dieter Rams developed his ten principles in relation to physical products. This document carries their underlying questions into websites, apps and digital services. It treats the principles as prompts for design judgement, not as a checklist or a claim that a product is good because it satisfies a set of rules.
@@ -22,7 +24,7 @@ A calm screen that hides a charge is not simple in any meaningful sense. A spoke
 
 A digital product is one of the places where a brand promise becomes tangible. The notes under each principle connect Rams’s design questions to visual-first and nonvisual brand experiences, including audio, Braille, touch, keyboard and voice. They consider how character, clarity, agency and trust travel through each mode.
 
-For the broader emotional outcomes, see [POUR reframed as brand experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/The%20WCAG%20POUR%20principles%20reframed%20through%20emotional%20outcomes%20for%20branding%20systems.md). For typography’s role in brand character, legibility, reading effort and digital delivery, see [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/main/Accessible_Typography_for_UX_and_Brand_Systems.md). The notes below point to these sources where they illuminate a particular principle.
+For the broader emotional outcomes, see [POUR reframed as brand experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md). For typography’s role in brand character, legibility, reading effort and digital delivery, see [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/main/Accessible_Typography_for_UX_and_Brand_Systems.md). The notes below point to these sources where they illuminate a particular principle.
 
 ## 1. Innovation should create meaningful capability
 
